@@ -4,6 +4,8 @@ Bienvenue sur le wiki français de MCQMaker !
 
 Cette page contient les informations nécessaires sur l'installation et l'utilisation de MCQMaker.
 
+## Présentation
+
 ## Installation
 
 ### Installation Windows
@@ -11,6 +13,26 @@ Cette page contient les informations nécessaires sur l'installation et l'utilis
 ### Installation MacOS
 
 ### Installation du répertoire Github
+
+#### Cloner le répertoire
+
+*Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'applications ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.*
+
+Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
+
+La connexion HTTPS demandera votre identifiant et votre mot de passe github pour télécharger les données depuis le serveur alors que la procédure est automatique pour la clé SSH si vous en avez créé une au préalable. Vous trouverez plus d'informations sur les clés SSH et github sur cette [page](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh). Si vous ne connaissez pas les clés SSH, la procédure HTTPS est recommandée.
+
+Pour installer le répertoire en HTTPS, entrez la commande : `git clone https://github.com/PaulCreusy/mcqmaker.git`
+
+Pour installer le répertoire en SSH, entrez la commande : `git clone git@github.com:PaulCreusy/mcqmaker.git`
+
+#### Installer les packages requis
+
+Pour installer les packages requis, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : `pip install -r requirements.txt`
+
+#### Lancement
+
+Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : `python3 MCQMaker.py`
 
 ## Pour bien commencer
 
