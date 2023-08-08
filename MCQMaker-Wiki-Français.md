@@ -64,6 +64,8 @@ Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre ter
 
 ## Guide détaillé
 
+### Mise à jour
+
 ### Menu des paramètres
 
 ### Menu de génération de QCM
