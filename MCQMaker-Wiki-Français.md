@@ -74,4 +74,5 @@ Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre ter
 
 ### Menu de gestion des classes
 
+## Divers
 
