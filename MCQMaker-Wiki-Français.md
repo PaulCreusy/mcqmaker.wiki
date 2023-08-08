@@ -10,6 +10,10 @@ Cette page contient les informations nécessaires sur l'installation et l'utilis
 
 ### Installation Windows
 
+Pour installer MCQMaker sous Windows, rendez vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Windows fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
+
+Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker.exe`.
+
 ### Installation MacOS
 
 ### Installation du répertoire Github
