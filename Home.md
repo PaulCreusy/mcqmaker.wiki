@@ -1,6 +1,6 @@
 # MCQMaker Wiki
 
-Welcome to the mcqmaker wiki!
+Welcome to the MCQMaker wiki!
 
 This wiki is available in english and in french. Choose your language by clicking the corresponding link below.
 
