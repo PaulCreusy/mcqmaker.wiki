@@ -91,3 +91,4 @@ Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre ter
 
 ## Divers
 
+### Utiliser ChatGPT
