@@ -30,6 +30,19 @@ Pour installer le répertoire en HTTPS, entrez la commande : `git clone https://
 
 Pour installer le répertoire en SSH, entrez la commande : `git clone git@github.com:PaulCreusy/mcqmaker.git`
 
+#### Environnement virtuel
+
+Pour gérer les packages de MQCMaker, vous voudrez peut-être utiliser un environnement virtuel. Dans le cas contraire, vous pouvez sauter cette étape.
+
+Installez tout d'abord le package d'environnement virtuel pour Python avec la commande : `pip install virtualenv`
+
+Créez ensuite l'environnement virtuel avec la commande : `python -m virtualenv mcqmaker_venv`
+
+Pour le démarrer utilisez l'une des commandes suivante : 
+
+- sous *Windows* : `mcqmaker_venv\Scripts\Activate.ps1`
+- sous *MacOS* ou *Linux* : `source mcqmaker_venv\bin\activate`
+
 #### Installer les packages requis
 
 Pour installer les packages requis, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : `pip install -r requirements.txt`
