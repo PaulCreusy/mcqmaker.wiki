@@ -6,3 +6,5 @@ This wiki is available in english and in french. Choose your language by clickin
 
 - [English](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-English-Wiki)
 - [French](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais)
+
+If you are a developer and want to know more about our application, you can visit our [technical documentation](https://github.com/PaulCreusy/mcqmaker/wiki/Technical-Documentation)
