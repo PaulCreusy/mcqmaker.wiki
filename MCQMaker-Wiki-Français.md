@@ -37,6 +37,8 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 [!IMPORTANT]  
 Crucial information necessary for users to succeed.
+> **Warning**
+> This is a warning
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
