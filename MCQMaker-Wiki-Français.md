@@ -32,6 +32,8 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 <p class="admonition-title">Nombre de questions</p>
 <p>Le nombre total de questions contenues dans la configuration est affich&#xE9; sur le menu de gauche.</p>
 </div>
+!!! tip Nombre de questions
+    Le nombre total de questions contenues dans la configuration est affiché sur le menu de gauche. 
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
