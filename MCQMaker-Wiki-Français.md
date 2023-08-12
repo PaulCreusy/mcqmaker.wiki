@@ -6,6 +6,12 @@ Crucial information necessary for users to succeed.
 > [!WARNING]  
 > Critical content demanding immediate user attention due to potential risks.
 
+> **Note**
+> This is a note
+
+> **Warning**
+> This is a warning
+
 Bienvenue sur le wiki français de MCQMaker !
 
 Cette page contient les informations nécessaires sur l'installation et l'utilisation de MCQMaker.
