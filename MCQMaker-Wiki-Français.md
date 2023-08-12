@@ -26,7 +26,12 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 #### Cloner le répertoire
 
-*Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'applications ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.*
+*Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'application ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.*
+
+<div class="admonition tip">
+<p class="admonition-title">Nombre de questions</p>
+<p>Le nombre total de questions contenues dans la configuration est affich&#xE9; sur le menu de gauche.</p>
+</div>
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
