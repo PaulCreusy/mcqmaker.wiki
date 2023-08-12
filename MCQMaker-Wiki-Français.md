@@ -1,5 +1,11 @@
 # MCQMaker Wiki Français
 
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
 Bienvenue sur le wiki français de MCQMaker !
 
 Cette page contient les informations nécessaires sur l'installation et l'utilisation de MCQMaker.
@@ -27,24 +33,6 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 #### Cloner le répertoire
 
 *Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'application ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.*
-
-<div class="admonition tip">
-<p class="admonition-title">Nombre de questions</p>
-<p>Le nombre total de questions contenues dans la configuration est affich&#xE9; sur le menu de gauche.</p>
-</div>
-!!! tip Nombre de questions
-    Le nombre total de questions contenues dans la configuration est affiché sur le menu de gauche. 
-
-[!IMPORTANT]  
-Crucial information necessary for users to succeed.
-> **Warning**
-> This is a warning
-
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
