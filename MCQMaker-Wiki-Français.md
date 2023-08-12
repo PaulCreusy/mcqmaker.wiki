@@ -1,9 +1,7 @@
 # MCQMaker Wiki Français
 
-> :warning: **If you are using mobile browser**  
+> :warning: **Warning**  
 > Be very careful here!
-
-WARNING: ceci est un avertissement
 
 Bienvenue sur le wiki français de MCQMaker !
 
