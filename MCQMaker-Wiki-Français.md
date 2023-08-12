@@ -26,8 +26,7 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 #### Cloner le répertoire
 
-
-> :warning: **Attention**  
+> ⚠️ **Attention**  
 > Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'application ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
@@ -44,20 +43,35 @@ Pour gérer les packages de MQCMaker, vous voudrez peut-être utiliser un enviro
 
 Installez tout d'abord le package d'environnement virtuel pour Python avec la commande : `pip install virtualenv`
 
-Créez ensuite l'environnement virtuel avec la commande : `python -m virtualenv mcqmaker_venv`
+Créez ensuite l'environnement virtuel avec la commande : 
+```bash
+python -m virtualenv mcqmaker_venv
+```
 
 Pour le démarrer utilisez l'une des commandes suivante : 
 
-- sous *Windows* : `mcqmaker_venv\Scripts\Activate.ps1`
-- sous *MacOS* ou *Linux* : `source mcqmaker_venv\bin\activate`
+- sous *Windows* : 
+```bash
+mcqmaker_venv\Scripts\Activate.ps1
+```
+- sous *MacOS* ou *Linux* : 
+```bash
+source mcqmaker_venv\bin\activate
+```
 
 #### Installer les packages requis
 
-Pour installer les packages requis, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : `pip install -r requirements.txt`
+Pour installer les packages requis, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : 
+```bash
+pip install -r requirements.txt
+```
 
 #### Lancement
 
-Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : `python3 MCQMaker.py`
+Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre terminal et entrez la commande : 
+```bash
+python3 MCQMaker.py
+```
 
 ## Pour bien commencer
 
@@ -88,6 +102,11 @@ Pour lancer l'application, rendez vous dans le dossier `mcqmaker` avec votre ter
 ### Mise à jour
 
 ### Menu des paramètres
+
+Le menu des paramètres est accessible depuis le menu principal en cliquant sur la roue dentée en bas à droite. Depuis ce menu, vous pouvez changer la langue de l'application parmi celles proposées ainsi que les dossiers d'export de QCMs, de bases de données ainsi que celui de stockage des classes.
+
+> ℹ️ **Changement de langue**  
+> Le changement de langue entraînera la fermeture de l'application et toutes les données en cours de manipulation non sauvegardées seront perdues. Il vous faudra redémarrer l'application par la suite.
 
 ### Menu de génération de QCM
 
