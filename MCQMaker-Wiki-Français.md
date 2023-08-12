@@ -40,6 +40,12 @@ Crucial information necessary for users to succeed.
 > **Warning**
 > This is a warning
 
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
 La connexion HTTPS demandera votre identifiant et votre mot de passe github pour télécharger les données depuis le serveur alors que la procédure est automatique pour la clé SSH si vous en avez créé une au préalable. Vous trouverez plus d'informations sur les clés SSH et github sur cette [page](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh). Si vous ne connaissez pas les clés SSH, la procédure HTTPS est recommandée.
