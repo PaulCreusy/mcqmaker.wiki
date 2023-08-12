@@ -1,16 +1,6 @@
 # MCQMaker Wiki Français
 
-[!IMPORTANT]  
-Crucial information necessary for users to succeed.
-
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
-
-> **Note**
-> This is a note
-
-> **Warning**
-> This is a warning
+> :warning: If you are using mobile browser: Be very careful here!
 
 Bienvenue sur le wiki français de MCQMaker !
 
