@@ -1,8 +1,5 @@
 # MCQMaker Wiki Français
 
-> :warning: **Warning**  
-> Be very careful here!
-
 Bienvenue sur le wiki français de MCQMaker !
 
 Cette page contient les informations nécessaires sur l'installation et l'utilisation de MCQMaker.
@@ -23,13 +20,15 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 Pour installer MCQMaker sous Linux, rendez-vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Linux fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
 
-Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker.exe`.
+Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker`.
 
 ### Installation du répertoire Github
 
 #### Cloner le répertoire
 
-*Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'application ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.*
+
+> :warning: **Attention**  
+> Avant de réaliser cette procédure, gardez en tête que celle-ci est surtout destinée aux développeurs voulant consulter ou éditer le code de l'application ou aux utilisateurs pour lesquels aucune version compilée n'est fournie. Python3 est nécessaire pour lancer le logiciel avec cette installation.
 
 Pour installer le répertoire github sur votre ordinateur, il existe deux procédures possibles : la connexion par HTTPS ou bien par clé SSH.
 
