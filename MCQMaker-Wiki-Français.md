@@ -18,6 +18,10 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 ### Installation Linux
 
+Pour installer MCQMaker sous Linux, rendez-vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Linux fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
+
+Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker.exe`.
+
 ### Installation du répertoire Github
 
 #### Cloner le répertoire
