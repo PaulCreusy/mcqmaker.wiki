@@ -16,6 +16,10 @@ Entrez dans le dossier et démarrez l'application en double cliquant sur le fich
 
 ### Installation MacOS
 
+Pour installer MCQMaker sous MacOS, rendez-vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Linux fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
+
+Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker`.
+
 ### Installation Linux
 
 Pour installer MCQMaker sous Linux, rendez-vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Linux fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
@@ -75,9 +79,21 @@ python3 MCQMaker.py
 
 ## Pour bien commencer
 
-### Réglage de l'application
+Cette section présente les principales fonctionnalités de l'application et les procédures à suivre pour les utiliser.
+
+### Menu principal
+
+![menu_principal](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b59261bf-f4c9-42e5-a2cb-87fc3f24a8d4)
+
+### Réglages de l'application
+
+Pour changer les paramètres de l'application rendez-vous dans le menu **Paramètres** en cliquant sur le rouage en bas à gauche de l'écran.
 
 #### Réglage de la langue
+
+
+
+Pour
 
 #### Réglage des dossiers
 
