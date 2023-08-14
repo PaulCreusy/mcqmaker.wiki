@@ -109,6 +109,16 @@ Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de 
 
 #### Import d'un QCM
 
+Pour importer un QCM, rendez vous dans le menu `Importer un QCM`.
+
+![Screenshot from 2023-08-14 13-59-55](https://github.com/PaulCreusy/mcqmaker/assets/91625562/d2de9deb-f8b0-436d-b32b-f4fadad67e6a)
+
+Vous pouvez ensuite copier-coller le texte à importer dans la zone de gauche ou bien charger un fichier en cliquant sur le bouton `Importer un QCM` juste au dessus, le texte sera ensuite importé dans la zone dédiée pour que vous puissiez le modifier si besoin. Cochez si besoin la case `Réponses indiquées` si le texte contient les réponses du QCM. Cliquez ensuite sur le bouton `Lancer l'analyse` pour analyser votre texte et détecter les questions. Vous trouverez plus d'informations sur les types de format supportés pour l'analyse dans la section [formats supportés par l'analyse](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-support%C3%A9s-par-lanalyse).
+
+Le résultat s'affichera sous forme de texte dans la zone de droite. Vérfiez-le rapidement pour corriger les erreurs dans la zone de gauche si besoin. Vous pouvez alors, comme dans le menu de création de QCM, sélectionner un dossier et entrer un nom de fichier puis cliquer sur le bouton `Convertir en base de données`. Vous serez alors redirigé dans le menu de création de QCM avec toutes vos questions importées pour faire les dernières corrections.
+
+![Screenshot from 2023-08-14 14-09-35](https://github.com/PaulCreusy/mcqmaker/assets/91625562/298ade3e-6e51-4abe-90fa-1d702612380c)
+
 #### Export d'un QCM
 
 MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
@@ -161,6 +171,10 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 ### Menu de génération de QCM
 
 ### Menu d'import de QCM
+
+#### Formats de fichiers supportés en import
+
+#### Formats supportés par l'analyse
 
 ### Menu de création de QCM
 
