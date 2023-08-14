@@ -214,9 +214,13 @@ Vous avez également la possibilité de personnaliser le QCM créé notamment à
 - `Mélanger toutes les questions` permet de mélanger toutes les questions du QCM, que ce soit au sein d'un même fichier de la base de données ou entre ces fichiers.
 - `Stocker les données dans la classe` permet d'enregistrer dans la classe sélectionnée les questions sélectionnées pour cette génération, ce qui permet d'éviter des doublons pour le prochain QCM.
 
-##### Choix de la classe
+#### Choix de la classe
 
-##### Sauvegarde dans les classes
+Pour choisir une classe, cliquez sur le bouton `Choisir une classe` puis sélectionnez-la dans le menu déroulant. Cette action limitera automatiquement le nombre de questions des fichiers choisis pour correspondre au nombre de questions restantes pour la classe.
+
+#### Sauvegarde dans les classes
+
+Pour sauvegardez les données dans une classe, choisissez une classe et cochez la case `Stocker les données dans la classe` (cette case est cochée par défaut quand une classe est choisie).
 
 #### Formats de sortie
 
@@ -287,5 +291,6 @@ La partie en haut à gauche du menu vous permet de sélectionner une classe déj
 ## Annexes
 
 Cette section contient quelques annexes et suggestions pour vous aider à exploiter MCQMaker à son plein potentiel.
-
+<!--
 ### Utiliser ChatGPT
+-->
