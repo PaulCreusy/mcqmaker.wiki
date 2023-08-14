@@ -6,6 +6,13 @@ Cette page contient les informations nécessaires sur l'installation et l'utilis
 
 ## Présentation
 
+MCQMaker est un logiciel avec une interface graphique qui vous permet d'importer, de créer, de modifier et de gérer des QCM dans différents formats tels que texte, docx, pdf ou xml pour Moodle. Il est conçu pour faciliter et accélérer la création et la gestion des QCM pour les enseignants.
+
+> :warning: **Avertissement**  
+> MCQMaker n'est pas un logiciel d'apprentissage à l'aide QCMs, d'autres très bons outils existent déjà dans ce domaine comme Anki ou bien Quizlet. Son objectif est de proposer à ses utilisateurs une manière simple et rapide de générer sous toutes sortes de formats des QCMs à l'aide de fichiers de questions.
+
+Un cas d'utilisation possible serait, par exemple, un professeur de langue qui souhaiterait donner à ses élèves toutes les semaines un QCM avec 10 questions de grammaire, 10 de vocabulaire et 10 de culture civilisationnelle. Avec MCQMaker, il est possible de créer un fichier de questions correspondant à chacune de ces catégories avec 100 questions dans chaque fichier. L'application permet ensuite au professeur de créer une configuration qui indique qu'il faut générer un QCM avec 10 questions de chaque catégorie, les mélanger entre elles mais en gardant des parties distinctes et en les sauvegardant pour éviter de donner deux fois la même question aux élèves. Le QCM peut ainsi être généré chaque semaine en quelques clics une fois les questions préparées et exporté par exemple au format docx de Word avec la mise en forme décidée par le professeur. Si le professeur souhaite utiliser des QCMs déjà existant, comme des annales de concours par exemple, il peut importer les questions directement dans MCQMaker à l'aide d'un menu dédié depuis un PDF par exemple.
+
 ## Installation
 
 ### Installation Windows
@@ -80,12 +87,6 @@ python3 MCQMaker.py
 ## Pour bien commencer
 
 Cette section présente les principales fonctionnalités de l'application et les procédures à suivre pour les utiliser.
-
-### Fonction de MCQMaker
-
-MCQMaker n'est pas un logiciel d'apprentissage à l'aide QCMs, d'autres très bons outils existent déjà dans ce domaine comme Anki ou bien Quizlet. Son objectif est de proposer à ses utilisateurs une manière simple et rapide de générer sous toutes sortes de formats des QCMs à l'aide de fichiers de questions.
-
-Un cas d'utilisation possible serait pour un professeur de langue qui souhaiterait donner à ses élèves toutes les semaines un QCM avec 10 questions de grammaire, 10 de vocabulaire et 10 de culture civilisationnelle. Avec MCQMaker, il est possible de créer un fichier de questions correspondant à chacune de ces catégories avec par exemple 100 questions dans chaque fichier. L'application permet ensuite au professeur de créer une configuration qui indique qu'il faut générer un QCM avec 10 questions de chaque catégorie, les mélanger entre elles mais en gardant des parties distinctes et en les sauvegardant pour éviter de donner deux fois la même question aux élèves. Le QCM peut ainsi être généré chaque semaine en quelques clics une fois les questions préparées et exporté par exemple au format docx de Word avec la mise en forme décidée par le professeur. Si le professeur souhaite utiliser des QCMs déjà existant, comme des annales de concours par exemple, il peut importer les questions directement dans MCQMaker à l'aide d'un menu dédié depuis un PDF par exemple.
 
 ### Réglage de l'application
 
