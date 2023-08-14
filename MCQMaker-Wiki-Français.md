@@ -85,11 +85,11 @@ Cette section présente les principales fonctionnalités de l'application et les
 
 ![menu_principal](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b59261bf-f4c9-42e5-a2cb-87fc3f24a8d4)
 
-### Réglages de l'application
+### Réglage de l'application
 
-Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-de-la-langue)
+Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-de-la-langue).
 
-#### Réglage des dossiers
+Il est également possible de modifier les dossiers utilisés par l'application mais vous pouvez également effectuer cette opération plus tard. Plus d'informations sont disponibles à la section [réglage des dossiers](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-des-dossiers).
 
 ### Les QCMs
 
