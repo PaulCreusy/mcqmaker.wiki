@@ -97,7 +97,7 @@ Pour créer un QCM, rendez vous dans le menu `Créer un QCM`.
 
 La première étape est de créer un dossier de questions. Ces dossiers ont pour but de faciliter le choix des fichiers dans les menus en permettant par exemple de les regrouper par thème. Plus d'informations sur la création de dossiers sont disponibles à la section [création de dossiers](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#cr%C3%A9ation-de-dossiers).
 
-Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de votre fichier de questions dans la zone de droite. Ne cliquez pas immédiatement sur `Sauvegarder la base de données`, cliquez sur les zones de textes nouvellement apparues pour entrer votre première question, ses différentes options et la bonne réponse. Vous pouvez ajouter autant de questions que vous le souhaitez. Plus d'informations sur ces opérations sont disponibles à la section [création de fichiers de questions](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais/#cr%C3%A9ation-de-fichiers-de-questions)
+Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de votre fichier de questions dans la zone de droite. Ne cliquez pas immédiatement sur `Sauvegarder la base de données`, cliquez sur les zones de textes nouvellement apparues pour entrer votre première question, ses différentes options et la bonne réponse. Vous pouvez ajouter autant de questions que vous le souhaitez. Plus d'informations sur ces opérations sont disponibles à la section [création de fichiers de questions](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais/#cr%C3%A9ation-de-fichiers-de-questions).
 
 
 #### Import d'un QCM
