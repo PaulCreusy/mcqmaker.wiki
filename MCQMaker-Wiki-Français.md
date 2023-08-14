@@ -81,6 +81,12 @@ python3 MCQMaker.py
 
 Cette section présente les principales fonctionnalités de l'application et les procédures à suivre pour les utiliser.
 
+### Philosophie de MCQMaker
+
+MCQMaker n'est pas un logiciel d'apprentissage à l'aide QCMs, d'autres très bons outils existent déjà dans ce domaine comme Anki ou bien Quizlet. Son objectif est de proposer à ses utilisateurs une manière simple et rapide de générer sous toutes sortes de formats des QCMs à l'aide de fichiers de questions.
+
+Un cas d'utilisation possible serait pour un professeur de langue qui souhaiterait donner à ses élèves toutes les semaines un QCM avec 10 questions de grammaire, 10 de vocabulaire et 10 de culture civilisationnelle. Avec MCQMaker, il est possible de créer un fichier de questions correspondant à chacune de ces catégories avec par exemple 100 questions dans chaque fichier. L'application permet ensuite au professeur de créer une configuration qui indique qu'il faut générer un QCM avec 10 questions de chaque catégorie, les mélanger entre elles mais en gardant des parties distinctes et en les sauvegardant pour éviter de donner deux fois la même question aux élèves. Le QCM peut ainsi être généré chaque semaine en quelques clics une fois les questions préparées et exporté par exemple au format docx de Word avec la mise en forme décidée par le professeur. Si le professeur souhaite utiliser des QCMs déjà existant, comme des annales de concours par exemple, il peut importer les questions directement dans MCQMaker à l'aide d'un menu dédié depuis un PDF par exemple.
+
 ### Réglage de l'application
 
 Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-de-la-langue).
