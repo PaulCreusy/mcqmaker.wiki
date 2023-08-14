@@ -87,13 +87,7 @@ Cette section présente les principales fonctionnalités de l'application et les
 
 ### Réglages de l'application
 
-Pour changer les paramètres de l'application rendez-vous dans le menu **Paramètres** en cliquant sur le rouage en bas à gauche de l'écran.
-
-#### Réglage de la langue
-
-
-
-Pour
+Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais/#r%C3%A9glage-de-la-langue)
 
 #### Réglage des dossiers
 
@@ -119,10 +113,18 @@ Pour
 
 ### Menu des paramètres
 
-Le menu des paramètres est accessible depuis le menu principal en cliquant sur la roue dentée en bas à droite. Depuis ce menu, vous pouvez changer la langue de l'application parmi celles proposées ainsi que les dossiers d'export de QCMs, de bases de données ainsi que celui de stockage des classes.
+Pour changer les paramètres de l'application rendez-vous dans le menu **Paramètres** en cliquant sur la roue dentée en bas à droite de l'écran.
+
+![menu_paramètres](https://github.com/PaulCreusy/mcqmaker/assets/91625562/da73bb79-7bdc-465f-9b4b-de8183f77427)
+
+Depuis ce menu, vous pouvez changer la langue de l'application parmi celles proposées ainsi que les dossiers d'export de QCMs, de bases de données ainsi que celui de stockage des classes.
+
+#### Réglage de la langue
+
+Pour changer la langue cliquez sur le bouton de sélection de la langue et choisissez celle que vous désirez. Pour le moment deux langues sont disponibles, l'anglais et le français. Un pop-up de confirmation vous demandera ensuite de valider votre choix. La validation déclenchera la fermeture de l'application et la langue choisie sera appliquée au prochain démarrage
 
 > ℹ️ **Changement de langue**  
-> Le changement de langue entraînera la fermeture de l'application et toutes les données en cours de manipulation non sauvegardées seront perdues. Il vous faudra redémarrer l'application par la suite.
+> Le changement de langue entraînera la fermeture de l'application et toutes les données en cours de manipulation non sauvegardées seront perdues.
 
 ### Menu de génération de QCM
 
