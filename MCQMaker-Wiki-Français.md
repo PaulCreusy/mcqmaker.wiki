@@ -81,10 +81,6 @@ python3 MCQMaker.py
 
 Cette section présente les principales fonctionnalités de l'application et les procédures à suivre pour les utiliser.
 
-### Menu principal
-
-![menu_principal](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b59261bf-f4c9-42e5-a2cb-87fc3f24a8d4)
-
 ### Réglage de l'application
 
 Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-de-la-langue).
@@ -110,6 +106,18 @@ Il est également possible de modifier les dossiers utilisés par l'application 
 ## Guide détaillé
 
 ### Mise à jour
+
+### Menu principal
+
+Voici le menu principal de MCQMaker, il vous permet d'accéder aux différents menus de l'application : 
+
+- [Menu paramètres](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+- [Menu de création de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+- [Menu d'import de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+- [Menu d'édition de la base de données](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+- [Menu d'édition des classes](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+
+![menu_principal](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b59261bf-f4c9-42e5-a2cb-87fc3f24a8d4)
 
 ### Menu des paramètres
 
