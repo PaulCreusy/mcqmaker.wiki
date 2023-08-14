@@ -108,6 +108,9 @@ Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de 
 
 ![Screenshot from 2023-08-14 10-43-08](https://github.com/PaulCreusy/mcqmaker/assets/91625562/e84d8e14-3b0f-436f-b9d9-a0135e03dc88)
 
+> :pencil: **Note**  
+> Tous les menus de MCQMaker supportent l'usage de `Tab` et `Shift+Tab` pour passer à la case suivant ou à la case précédente. Cela peut vous permettre de rentrer vos questions beaucoup plus rapidement.
+
 #### Import d'un QCM
 
 Pour importer un QCM, rendez vous dans le menu `Importer un QCM`.
@@ -126,7 +129,22 @@ Le résultat s'affichera sous forme de texte dans la zone de droite. Vérfiez-le
 
 #### Export d'un QCM
 
-MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
+> :pencil: **Note**  
+> MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
+
+Pour créer un QCM, rendez vous dans le menu `Générer un QCM`.
+
+![Screenshot from 2023-08-14 14-25-05](https://github.com/PaulCreusy/mcqmaker/assets/91625562/12d54e49-0626-4f62-9a6b-232704f0dca5)
+
+Ce menu contient beaucoup d'options différentes mais toutes ne sont pas nécessaires pour une première utilisation. Cette section se concentrera sur l'essentiel, vous trouverez plus d'informations dans la section [menu de génération de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-de-g%C3%A9n%C3%A9ration-de-qcm).
+
+Nous allons ici générer un QCM à l'aide des fichiers de démo présents dans MCQMaker. Commencez par rentrer un nom pour le QCM dans la zone dédiée en haut à gauche de l'écran. Sélectionnez ensuite le dossier `Demo MCQs` dans le menu déroulant `Choisir un dossier` puis sélectionnez l'un des fichiers de démo. Entrez le nombre de questions et cliquez sur le `+`. Ce nombre de questions peut ensuite être modifié dans la liste des fichiers utilisés qui apparait en dessous. Vous pouvez maintenant recommencer l'opération avec un autre fichier pour ajouter un deuxième fichier de questions à votre QCM. Le nombre total de questions est affiché dans le menu de gauche et des cases à cocher vous permettent également de choisir de mélanger ou non les questions. Une fois tous les paramètres réglés, cliquez sur le bouton `Générer le QCM`.
+
+![image](https://github.com/PaulCreusy/mcqmaker/assets/91625562/737a1d74-105f-4111-b2f4-c563e4f43bb5)
+
+Un popup apparaît alors avec le choix des formats d'export pour le QCM. Choisissez les formats désirés et cliquez sur `Lancer la génération`. Plus d'informations sur les formats de sortie sont disponibles dans la section [formats de sortie](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-de-sortie).
+
+Vous trouverez ensuite votre QCM dans un dossier portant le nom du QCM à l'intérieur de votre dossier d'export. Il s'agit par défaut du dossier `Export` présent dans le dossier de MCQMaker.
 
 ### Les classes
 
@@ -174,6 +192,16 @@ Par défaut, MCQMaker crée ses propres dossiers pour contenir les données de c
 Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuite sur le bouton de modification du dossier que vous souhaitez changer. Un explorateur de fichier s'ouvrira alors, vous permettant de sélectionner le dossier.
 
 ### Menu de génération de QCM
+
+#### Gestion des configurations
+
+#### Options de génération
+
+##### Choix de la classe
+
+##### Sauvegarde dans les classes
+
+#### Formats de sortie
 
 ### Menu d'import de QCM
 
