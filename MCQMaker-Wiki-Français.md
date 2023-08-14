@@ -87,7 +87,7 @@ Cette section présente les principales fonctionnalités de l'application et les
 
 ### Réglages de l'application
 
-Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais/#r%C3%A9glage-de-la-langue)
+Avant de commencer à utiliser l'application, nous vous conseillons de régler la langue. Plus d'informations sont disponibles à la section [réglage de la langue](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#r%C3%A9glage-de-la-langue)
 
 #### Réglage des dossiers
 
