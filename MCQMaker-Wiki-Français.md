@@ -89,11 +89,20 @@ Il est également possible de modifier les dossiers utilisés par l'application 
 
 ### Les QCMs
 
-##### Création d'un QCM
+#### Création d'un QCM
 
-##### Import d'un QCM
+Pour créer un QCM, rendez vous dans le menu `Créer un QCM`.
 
-##### Export d'un QCM
+![Screenshot from 2023-08-14 09-53-59](https://github.com/PaulCreusy/mcqmaker/assets/91625562/7097023c-22b1-457e-8015-4a7fd14d8b30)
+
+La première étape est de créer un dossier de questions. Ces dossiers ont pour but de faciliter le choix des fichiers dans les menus en permettant par exemple de les regrouper par thème. Plus d'informations sur la création de dossiers sont disponibles à la section []()
+
+
+#### Import d'un QCM
+
+#### Export d'un QCM
+
+MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
 
 ### Les classes
 
@@ -145,6 +154,18 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 ### Menu d'import de QCM
 
 ### Menu de création de QCM
+
+#### Création de dossiers
+
+Pour créer un dossier, cliquez sur `Nouveau` dans le menu déroulant des dossiers. Entrez ensuite le nom du dossier à créer puis cliquez sur `Créer le dossier`. Le nouveau dossier sera ensuite automatiquement sélectionné.
+
+#### Création de fichiers de questions
+
+##### Ajout de questions
+
+##### Ajout d'options
+
+##### Sélection de la bonne réponse
 
 ### Menu de gestion des classes
 
