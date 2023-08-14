@@ -195,13 +195,31 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 
 #### Gestion des configurations
 
+#### Choix du template
+
+Afin de permettre la génération en `docx`, sélectionnez le template Word que vous souhaitez utiliser. Un template par défaut a été fourni dans le dossier `Templates`, mais vous pouvez le modifier, en particulier son style, tant que les conventions suivantes sont conservées :
+- pour afficher le titre du QCM, si vous souhaitez le spécifier, la syntaxe `{NAME_MCQ}` doit être utilisée.
+- pour afficher la liste des questions, les indicateurs `### LIST_QUESTIONS_START ###`, pour indiquer le début de cette liste, et `### LIST_QUESTIONS_END ###`, pour indiquer sa fin, doivent être présents.
+- pour chaque question, les conventions suivantes sont utilisées :
+  - `{ID_QUESTION}` pour afficher le numéro de la question
+  - `{QUESTION}` pour afficher la question
+  - `{LIST_OPTIONS}` pour afficher toutes les options en colonne
+
 #### Options de génération
+
+Vous avez également la possibilité de personnaliser le QCM créé notamment à l'aide des trois cases à cocher :
+- `Mélanger par parties` permet de mélanger les questions au sein d'un même fichier de la base de données.
+- `Mélanger toutes les questions` permet de mélanger toutes les questions du QCM, que ce soit au sein d'un même fichier de la base de données ou entre ces fichiers.
+- `Stocker les données dans la classe` permet d'enregistrer dans la classe sélectionnée les questions sélectionnées pour cette génération, ce qui permet d'éviter des doublons pour le prochain QCM.
 
 ##### Choix de la classe
 
 ##### Sauvegarde dans les classes
 
 #### Formats de sortie
+
+> :information_source: **Info**
+> Le format `docx` n'est disponible que si vous avez sélectionné un template au préalable.
 
 ### Menu d'import de QCM
 
@@ -210,6 +228,8 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 #### Formats supportés par l'analyse
 
 ### Menu de création de QCM
+
+![Screenshot from 2023-08-14 09-53-59](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b3a11408-fd31-4f3c-be1a-3185e06997b4)
 
 #### Création de dossiers
 
@@ -221,11 +241,24 @@ Les dossiers sont supprimés automatiquement quand le dernier fichier de questio
 
 #### Création de fichiers de questions
 
-##### Ajout de questions
+Vous pouvez créer un fichier dans un dossier de la base de données à partir de ce menu ; pour cela, vous pouvez sélectionner le nom du dossier souhaité, puis sélectionner `Nouveau`. Vous pouvez ensuite spécifier le nom de ce nouveau fichier, qui ne soit pas un nom déjà pris par un fichier de ce même dossier, puis le sauvegarder avant ou après avoir inséré quelques questions dans la base de données à partir du menu du bas. Cette fonctionnalité est détaillée juste ensuite.
 
-##### Ajout d'options
+#### Edition d'un fichier de questions
 
-##### Sélection de la bonne réponse
+![Screenshot from 2023-08-14 10-43-08](https://github.com/PaulCreusy/mcqmaker/assets/91625562/49cffd02-43a6-4295-aa1f-7149ac032063)
+
+
+Vous pouvez éditer un fichier, que ce soit un nouveau ou un précédemment sauvegardé à l'aide de la partie inférieure de l'écran. Chaque question est affichée dans cette partie, en étant affectée à un numéro, et les choix de réponses possibles sont affichés en dessous, chacun associé à une case à cocher signifiant qu'il s'agit de la bonne réponse. Vous pouvez ajouter une option en cliquant sur le bouton `Ajouter une option` situé à la fin de la liste d'options déjà existantes.
+Vous pouvez également supprimer une question en cliquant sur le bouton poubelle situé à la fin de chaque question. 
+Vous pouvez finalement rajouter une question en cliquant sur le bouton `Ajouter une question` situé en bas de l'écran.
+
+#### Détection des erreurs
+
+Lors de la sauvegarde d'un fichier, plusieurs vérifications sont effectuées sur le contenu que vous aurez rentré :
+
+- tout d'abord, une question où rien n'a été entré dans la zone de texte intitulée `Question` ne sera pas prise en compte, et donc non sauvegardée, même si des informations sont contenues dans les champs d'options.
+- ensuite, un message d'erreur apparaîtra si aucune bonne réponse n'a été sélectionnée, interrompant la sauvegarde de la totalité de la base de données. L'utilisateur devra sélectionner une bonne réponse dans la question considérée puis sauvegarder à nouveau le fichier.
+- finalement, une option vide ne sera pas considérée et donc non sauvegardée. S'il s'agissait de l'unique bonne réponse à la question, le même message d'erreur que précédemment sera affiché.
 
 #### Suppression de fichiers de questions
 
@@ -235,6 +268,19 @@ Pour supprimer un fichier de question sélectionnez-le avec les menus déroulant
 > Cette suppression est définitive.
 
 ### Menu de gestion des classes
+
+![Screenshot from 2023-08-14 14-51-31](https://github.com/PaulCreusy/mcqmaker/assets/91625562/79ac6284-2cd3-4c95-85d3-8e8d99c11f38)
+
+#### Création de classe
+
+La partie de droite de ce menu permet de créer une nouvelle classe, après avoir spécifié son nom dans la zone de texte correspondante. Vous ne pourrez pas créer une classe ayant le même nom qu'une classe déjà existante.
+
+#### Classes existantes
+
+La partie en haut à gauche du menu vous permet de sélectionner une classe déjà existante. Le contenu de la classe sélectionnée sera affiché dans la partie inférieure de la fenêtre. Pour chaque fichier de la base de données, le ratio du nombre de questions utilisées par rapport au nombre total de questions sera indiqué à côté. Vous pouvez réinitialiser les données de cette classe en cliquant sur le bouton dédié : cela signifie que toutes les questions de tous les fichiers de la base de données seront de nouveau accessibles à la classe.
+
+> :warning: **Attention**  
+> Réinitialiser les données d'une classe est une action irréversible.
 
 ## Divers
 
