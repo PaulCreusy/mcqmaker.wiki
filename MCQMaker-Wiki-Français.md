@@ -111,11 +111,11 @@ Il est également possible de modifier les dossiers utilisés par l'application 
 
 Voici le menu principal de MCQMaker, il vous permet d'accéder aux différents menus de l'application : 
 
-- [Menu paramètres](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
-- [Menu de création de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
-- [Menu d'import de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
-- [Menu d'édition de la base de données](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
-- [Menu d'édition des classes](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-paramètres)
+- [Menu paramètres](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-des-param%C3%A8tres)
+- [Menu de génération de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-de-g%C3%A9n%C3%A9ration-de-qcm)
+- [Menu d'import de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-dimport-de-qcm)
+- [Menu d'édition de la base de données](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-dimport-de-qcm)
+- [Menu d'édition des classes](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-dimport-de-qcm)
 
 ![menu_principal](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b59261bf-f4c9-42e5-a2cb-87fc3f24a8d4)
 
