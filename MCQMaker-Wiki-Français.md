@@ -160,6 +160,8 @@ Cette section présente en détail toutes les fonctionnalités des menus de MCQM
 
 ### Mise à jour
 
+Pour mettre à jour MQCMaker, exécutez le programme `Update` situé dans le dossier de MCQMaker. Indiquez que vous souhaitez effectuer la mise à jour et patientez quelques instants. Un popup vous indiquera que la mise à jour a bien été effectuée ou que vous possédez déjà la dernière version de MCQMaker.
+
 ### Menu principal
 
 Voici le menu principal de MCQMaker, il vous permet d'accéder aux différents menus de l'application : 
@@ -195,7 +197,15 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 
 ### Menu de génération de QCM
 
+![Screenshot from 2023-08-14 14-25-05](https://github.com/PaulCreusy/mcqmaker/assets/91625562/6718b83c-dc45-4761-838e-2fcb83d8d444)
+
 #### Gestion des configurations
+
+Les configurations vous permettent de sauvegarder des paramétrages de génération de QCM afin de les créer plus rapidement si vous souhaitez en réaliser plusieurs sur la même structure.
+
+Vous pouvez sauvegarder une configuration une fois le QCM paramétré en cliquant sur le bouton `Sauvegarder la configuration`.
+
+Vous pouvez charger une configuration cliquant sur le bouton `Charger une configuration` et en choisissant le fichier correspondant dans l'explorateur.
 
 #### Choix du template
 
@@ -224,14 +234,46 @@ Pour sauvegardez les données dans une classe, choisissez une classe et cochez l
 
 #### Formats de sortie
 
+Les formats de sortie possibles sont :
+
+- `txt`, un export en fichier texte très modulable.
+- `h5p`, un format spécial pour l'exporter dans l'exercice [fill in the blanks](https://h5p.org/fill-in-the-blanks) ou bien [single choice set](https://h5p.org/single-choice-set) pour intégrer les questions dans un site web. Notez que pour exporter correctement en fill in the blanks, la question doit contenir `...` dans le texte.
+- `xml`, un export pour Moodle.
+- `docx`, un export sous Word facilement modifiable correspondant au template fourni par l'utilisateur.
+
 > :information_source: **Info**
 > Le format `docx` n'est disponible que si vous avez sélectionné un template au préalable.
 
 ### Menu d'import de QCM
 
+![Screenshot from 2023-08-14 13-59-55](https://github.com/PaulCreusy/mcqmaker/assets/91625562/5e2baf51-c4c6-4e97-a923-0519decc206c)
+
 #### Formats de fichiers supportés en import
 
+Les formats de fichiers supportés en import sont : 
+
+- `PDF`
+- `docx`
+- `txt` ou tout autre format texte
+
 #### Formats supportés par l'analyse
+
+La fonction d'analyse de l'import a été créée dans le but d'être la plus pratique possible, elle ne demande donc pas de formatter le texte dans un format précis mais nécessite de respecter plusieurs points : 
+
+- La mise en forme doit être la plus régulière possible, éviter les textes parasites entre les questions ou les changements de conventions
+- Si les réponses sont fournies, celle-ci doivent se trouver entre chaque question sur une ligne à part ou bien sur la même ligne que la question.
+- Les réponses sont détectés soit par le numéro de la réponse, soit par leur contenu. Tout autre type de réponse ne marchera pas.
+- Les questions ne doivent pas contenir de retour à la ligne.
+
+> Exemple de format possible  
+> 1. What region is Lille located in?  
+>   a) Normandy  
+>   b) Brittany  
+>   c) Hauts-de-France  
+>   d) Auvergne-Rhône-Alpes  
+
+> Exemple de format possible  
+> What region is Lille located in? a) Normandy b) Brittany c) Hauts-de-France d) Auvergne-Rhône-Alpes
 
 ### Menu de création de QCM
 
