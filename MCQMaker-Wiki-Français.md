@@ -81,7 +81,7 @@ python3 MCQMaker.py
 
 Cette section présente les principales fonctionnalités de l'application et les procédures à suivre pour les utiliser.
 
-### Philosophie de MCQMaker
+### Fonction de MCQMaker
 
 MCQMaker n'est pas un logiciel d'apprentissage à l'aide QCMs, d'autres très bons outils existent déjà dans ce domaine comme Anki ou bien Quizlet. Son objectif est de proposer à ses utilisateurs une manière simple et rapide de générer sous toutes sortes de formats des QCMs à l'aide de fichiers de questions.
 
@@ -105,6 +105,7 @@ La première étape est de créer un dossier de questions. Ces dossiers ont pour
 
 Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de votre fichier de questions dans la zone de droite. Ne cliquez pas immédiatement sur `Sauvegarder la base de données`, cliquez sur les zones de textes nouvellement apparues pour entrer votre première question, ses différentes options et la bonne réponse. Vous pouvez ajouter autant de questions que vous le souhaitez. Plus d'informations sur ces opérations sont disponibles à la section [création de fichiers de questions](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais/#cr%C3%A9ation-de-fichiers-de-questions).
 
+![Screenshot from 2023-08-14 10-43-08](https://github.com/PaulCreusy/mcqmaker/assets/91625562/e84d8e14-3b0f-436f-b9d9-a0135e03dc88)
 
 #### Import d'un QCM
 
