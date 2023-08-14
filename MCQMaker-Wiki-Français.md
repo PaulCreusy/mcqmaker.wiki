@@ -119,6 +119,10 @@ Le résultat s'affichera sous forme de texte dans la zone de droite. Vérfiez-le
 
 ![Screenshot from 2023-08-14 14-09-35](https://github.com/PaulCreusy/mcqmaker/assets/91625562/298ade3e-6e51-4abe-90fa-1d702612380c)
 
+> :pencil: **Note**  
+> Faites attention à bien nettoyer le texte avant le texte avant import pour le rendre le plus régulier possible et enlever par exemple les phrases de consigne. Le résultat sera ainsi bien meilleur.
+
+
 #### Export d'un QCM
 
 MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
@@ -182,6 +186,10 @@ Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuit
 
 Pour créer un dossier, cliquez sur `Nouveau` dans le menu déroulant des dossiers. Entrez ensuite le nom du dossier à créer puis cliquez sur `Créer le dossier`. Le nouveau dossier sera ensuite automatiquement sélectionné.
 
+#### Suppression de dossiers
+
+Les dossiers sont supprimés automatiquement quand le dernier fichier de questions qu'ils contiennent est supprimé.
+
 #### Création de fichiers de questions
 
 ##### Ajout de questions
@@ -189,6 +197,13 @@ Pour créer un dossier, cliquez sur `Nouveau` dans le menu déroulant des dossie
 ##### Ajout d'options
 
 ##### Sélection de la bonne réponse
+
+#### Suppression de fichiers de questions
+
+Pour supprimer un fichier de question sélectionnez-le avec les menus déroulants et cliquez sur la poubelle à côté de son nom.
+
+> :warning: **Attention**  
+> Cette suppression est définitive.
 
 ### Menu de gestion des classes
 
