@@ -148,6 +148,8 @@ Vous trouverez ensuite votre QCM dans un dossier portant le nom du QCM à l'int�
 
 ### Les classes
 
+![image](https://github.com/PaulCreusy/mcqmaker/assets/91625562/90bcd890-ca8d-4abd-be84-864c67c577a4)
+
 Dans MCQMaker les classes vous permettent de sauvegarder la liste des questions utilisées en sélectionnant une classe et cette option dans le menu de génération de QCM. Cela vous permet de générer plusieurs fois des QCMs avec le même fichier de questions pour les mêmes personnes en étant sûr que les mêmes questions ne seront pas données deux fois. En effet, en sélectionnant une classe avec des données dans le menu de génération de QCM, vous pourrez voir que le nombre maximal de questions diminue sur certains fichiers. L'explication est que certaines de ces questions ont déjà été utilisées et ne sont donc plus disponibles.
 
 Ce menu vous permet de voir les données stockées dans vos classes et d'en créer de nouvelles. Vous trouverez plus d'informations à ce sujet dans la sections [menu de gestion des classes](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-de-gestion-des-classes).
