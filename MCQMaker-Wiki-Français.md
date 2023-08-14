@@ -126,6 +126,12 @@ Pour changer la langue cliquez sur le bouton de sélection de la langue et chois
 > ℹ️ **Changement de langue**  
 > Le changement de langue entraînera la fermeture de l'application et toutes les données en cours de manipulation non sauvegardées seront perdues.
 
+#### Réglage des dossiers
+
+Par défaut, MCQMaker crée ses propres dossiers pour contenir les données de classe, les questions des QCMs et les QCMs générés, au même endroit que celui où se trouve l'exécutable de l'application. Néanmoins afin d'offir à l'utilisateur plus de flexibilité, il est possible de changer ces dossiers par défaut.
+
+Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuite sur le bouton de modification du dossier que vous souhaitez changer. Un explorateur de fichier s'ouvrira alors, vous permettant de sélectionner le dossier.
+
 ### Menu de génération de QCM
 
 ### Menu d'import de QCM
