@@ -144,6 +144,9 @@ Nous allons ici générer un QCM à l'aide des fichiers de démo présents dans 
 
 Un popup apparaît alors avec le choix des formats d'export pour le QCM. Choisissez les formats désirés et cliquez sur `Lancer la génération`. Plus d'informations sur les formats de sortie sont disponibles dans la section [formats de sortie](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-de-sortie).
 
+> :warning: Attention  
+> Si vous ne sauvegardez pas votre configuration, celle-ci disparaîtra après la génération du QCM.
+
 Vous trouverez ensuite votre QCM dans un dossier portant le nom du QCM à l'intérieur de votre dossier d'export. Il s'agit par défaut du dossier `Export` présent dans le dossier de MCQMaker.
 
 ### Les classes
