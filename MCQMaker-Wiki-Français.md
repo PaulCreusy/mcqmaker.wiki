@@ -248,7 +248,7 @@ Les formats de sortie possibles sont :
 - `xml`, un export pour Moodle.
 - `docx`, un export sous Word facilement modifiable correspondant au template fourni par l'utilisateur.
 
-> :information_source: **Génération sous format Word**
+> :information_source: **Génération sous format Word**  
 > Le format `docx` n'est disponible que si vous avez sélectionné un template au préalable.
 
 ### Menu d'import de QCM
