@@ -134,20 +134,17 @@ Le résultat s'affichera sous forme de texte dans la zone de droite. Vérifiez-l
 > :pencil: **Bases de données par défaut**  
 > MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations afin de vous familiariser avec ce menu et les formats d'export.
 
-Pour créer un QCM, rendez vous dans le menu `Générer un QCM`.
+Pour créer un QCM, rendez-vous dans le menu `Générer un QCM`.
 
 ![Screenshot from 2023-08-14 14-25-05](https://github.com/PaulCreusy/mcqmaker/assets/91625562/12d54e49-0626-4f62-9a6b-232704f0dca5)
 
 Ce menu contient beaucoup d'options différentes mais toutes ne sont pas nécessaires pour une première utilisation. Cette section se concentrera sur l'essentiel, vous trouverez plus d'informations dans la section [menu de génération de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-de-g%C3%A9n%C3%A9ration-de-qcm).
 
-Nous allons ici générer un QCM à l'aide des fichiers de démo présents dans MCQMaker. Commencez par rentrer un nom pour le QCM dans la zone dédiée en haut à gauche de l'écran. Sélectionnez ensuite le dossier `Demo MCQs` dans le menu déroulant `Choisir un dossier` puis sélectionnez l'un des fichiers de démo. Entrez le nombre de questions et cliquez sur le `+`. Ce nombre de questions peut ensuite être modifié dans la liste des fichiers utilisés qui apparait en dessous. Vous pouvez maintenant recommencer l'opération avec un autre fichier pour ajouter un deuxième fichier de questions à votre QCM. Le nombre total de questions est affiché dans le menu de gauche et des cases à cocher vous permettent également de choisir de mélanger ou non les questions. Une fois tous les paramètres réglés, cliquez sur le bouton `Générer le QCM`.
+Nous allons ici générer un QCM à l'aide des fichiers de démo présents dans MCQMaker. Commencez par rentrer un nom pour le QCM dans la zone dédiée en haut à gauche de l'écran. Sélectionnez ensuite le dossier `Demo MCQs` dans le menu déroulant `Choisir un dossier` puis sélectionnez l'un des fichiers de démo. Entrez le nombre de questions souhaité et cliquez sur le `+`. Ce nombre de questions peut ensuite être modifié dans la liste des fichiers utilisés qui apparaît en dessous. Vous pouvez maintenant réitérer l'opération avec un autre fichier, afin d'ajouter une nouvelle base de données de questions à votre QCM. Le nombre total de questions est affiché dans le menu de gauche et des cases à cocher vous permettent également de choisir de mélanger ou non les questions. Une fois tous les paramètres réglés, cliquez sur le bouton `Générer le QCM`.
 
 ![image](https://github.com/PaulCreusy/mcqmaker/assets/91625562/737a1d74-105f-4111-b2f4-c563e4f43bb5)
 
-Un popup apparaît alors avec le choix des formats d'export pour le QCM. Choisissez les formats désirés et cliquez sur `Lancer la génération`. Plus d'informations sur les formats de sortie sont disponibles dans la section [formats de sortie](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-de-sortie).
-
-> :warning: Attention  
-> Si vous ne sauvegardez pas votre configuration, celle-ci disparaîtra après la génération du QCM.
+Une fenêtre apparaît alors avec le choix des formats d'export pour le QCM. Choisissez les formats désirés et cliquez sur `Lancer la génération`. Plus d'informations sur les formats de sortie sont disponibles dans la section [formats de sortie](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-de-sortie).
 
 Vous trouverez ensuite votre QCM dans un dossier portant le nom du QCM à l'intérieur de votre dossier d'export. Il s'agit par défaut du dossier `Export` présent dans le dossier de MCQMaker.
 
@@ -155,17 +152,19 @@ Vous trouverez ensuite votre QCM dans un dossier portant le nom du QCM à l'int�
 
 ![image](https://github.com/PaulCreusy/mcqmaker/assets/91625562/90bcd890-ca8d-4abd-be84-864c67c577a4)
 
-Dans MCQMaker les classes vous permettent de sauvegarder la liste des questions utilisées en sélectionnant une classe et cette option dans le menu de génération de QCM. Cela vous permet de générer plusieurs fois des QCMs avec le même fichier de questions pour les mêmes personnes en étant sûr que les mêmes questions ne seront pas données deux fois. En effet, en sélectionnant une classe avec des données dans le menu de génération de QCM, vous pourrez voir que le nombre maximal de questions diminue sur certains fichiers. L'explication est que certaines de ces questions ont déjà été utilisées et ne sont donc plus disponibles.
+Dans MCQMaker les classes vous permettent de sauvegarder la liste des questions utilisées lors de la génération en sélectionnant une classe et cette option dans le menu de génération de QCM. Cela vous permet de générer plusieurs fois des QCMs avec le même fichier de questions pour les mêmes personnes en étant sûr que les mêmes questions ne seront pas données deux fois. En effet, en sélectionnant une classe avec des données dans le menu de génération de QCM, vous pourrez voir que le nombre maximal de questions diminue sur certains fichiers. L'explication est que certaines de ces questions ont déjà été utilisées et ne sont donc plus disponibles pour une génération future.
 
 Ce menu vous permet de voir les données stockées dans vos classes et d'en créer de nouvelles. Vous trouverez plus d'informations à ce sujet dans la sections [menu de gestion des classes](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#menu-de-gestion-des-classes).
 
 ## Guide détaillé
 
-Cette section présente en détail toutes les fonctionnalités des menus de MCQMaker.
+Cette section présente en détails toutes les fonctionnalités des menus de MCQMaker.
 
 ### Mise à jour
 
-Pour mettre à jour MQCMaker, exécutez le programme `Update` situé dans le dossier de MCQMaker. Indiquez que vous souhaitez effectuer la mise à jour et patientez quelques instants. Un popup vous indiquera que la mise à jour a bien été effectuée ou que vous possédez déjà la dernière version de MCQMaker.
+Pour mettre à jour MQCMaker, exécutez le programme `Update.exe` situé dans le dossier de MCQMaker. Indiquez que vous souhaitez effectuer la mise à jour et patientez quelques instants. Un popup vous indiquera que la mise à jour a bien été effectuée ou que vous possédez déjà la dernière version de MCQMaker.
+
+Il vous est également possible d'effectuer une mise à jour manuelle du logiciel si vous le souhaitez. Pour cela, rendez-vous sur cette [page](https://github.com/PaulCreusy/mcqmaker/releases) et téléchargez la version que vous voulez installer. Vous n'aurez ensuite qu'à remplacer les dossiers `data`, `Classes`, `Export`, `Question Database` et `Templates` pour ceux que vous utilisiez dans la version précédente, afin de récupérer toutes les données que vous aviez créées antérieurement.
 
 ### Menu principal
 
@@ -181,7 +180,7 @@ Voici le menu principal de MCQMaker, il vous permet d'accéder aux différents m
 
 ### Menu des paramètres
 
-Pour changer les paramètres de l'application rendez-vous dans le menu **Paramètres** en cliquant sur la roue dentée en bas à droite de l'écran.
+Pour changer les paramètres de l'application, rendez-vous dans le menu **Paramètres** en cliquant sur la roue dentée en bas à droite de l'écran.
 
 ![menu_paramètres](https://github.com/PaulCreusy/mcqmaker/assets/91625562/da73bb79-7bdc-465f-9b4b-de8183f77427)
 
@@ -189,14 +188,14 @@ Depuis ce menu, vous pouvez changer la langue de l'application parmi celles prop
 
 #### Réglage de la langue
 
-Pour changer la langue cliquez sur le bouton de sélection de la langue et choisissez celle que vous désirez. Pour le moment deux langues sont disponibles, l'anglais et le français. Un pop-up de confirmation vous demandera ensuite de valider votre choix. La validation déclenchera la fermeture de l'application et la langue choisie sera appliquée au prochain démarrage
+Pour changer la langue cliquez sur le bouton de sélection de la langue et choisissez celle que vous désirez. Pour le moment deux langues sont disponibles, l'anglais et le français. Une fenêtre de confirmation vous demandera ensuite de valider votre choix. La validation déclenchera la fermeture de l'application et la langue choisie sera appliquée au prochain démarrage.
 
 > ℹ️ **Changement de langue**  
 > Le changement de langue entraînera la fermeture de l'application et toutes les données en cours de manipulation non sauvegardées seront perdues.
 
 #### Réglage des dossiers
 
-Par défaut, MCQMaker crée ses propres dossiers pour contenir les données de classe, les questions des QCMs et les QCMs générés, au même endroit que celui où se trouve l'exécutable de l'application. Néanmoins afin d'offir à l'utilisateur plus de flexibilité, il est possible de changer ces dossiers par défaut.
+Par défaut, MCQMaker crée ses propres dossiers pour contenir les données de classes, les questions des QCMs et les QCMs générés, au même endroit que celui où se trouve l'exécutable de l'application. Néanmoins, afin d'offir à l'utilisateur plus de flexibilité, il est possible de changer ces dossiers par défaut.
 
 Pour ce faire, créez un nouveau dossier à l'endroit désiré et cliquez ensuite sur le bouton de modification du dossier que vous souhaitez changer. Un explorateur de fichier s'ouvrira alors, vous permettant de sélectionner le dossier.
 
@@ -211,6 +210,9 @@ Les configurations vous permettent de sauvegarder des paramétrages de générat
 Vous pouvez sauvegarder une configuration une fois le QCM paramétré en cliquant sur le bouton `Sauvegarder la configuration`.
 
 Vous pouvez charger une configuration cliquant sur le bouton `Charger une configuration` et en choisissant le fichier correspondant dans l'explorateur.
+
+> :warning: **Sauvegarde de configuration**  
+> Si vous ne sauvegardez pas votre configuration avant de générer un QCM, celle-ci disparaîtra juste ensuite.
 
 #### Choix du template
 
@@ -227,7 +229,7 @@ Afin de permettre la génération en `docx`, sélectionnez le template Word que 
 Vous avez également la possibilité de personnaliser le QCM créé notamment à l'aide des trois cases à cocher :
 - `Mélanger par parties` permet de mélanger les questions au sein d'un même fichier de la base de données.
 - `Mélanger toutes les questions` permet de mélanger toutes les questions du QCM, que ce soit au sein d'un même fichier de la base de données ou entre ces fichiers.
-- `Stocker les données dans la classe` permet d'enregistrer dans la classe sélectionnée les questions sélectionnées pour cette génération, ce qui permet d'éviter des doublons pour le prochain QCM.
+- `Stocker les données dans la classe` permet d'enregistrer dans la classe sélectionnée les questions utilisées pour cette génération, ce qui permet d'éviter des doublons pour le prochain QCM.
 
 #### Choix de la classe
 
@@ -235,7 +237,7 @@ Pour choisir une classe, cliquez sur le bouton `Choisir une classe` puis sélect
 
 #### Sauvegarde dans les classes
 
-Pour sauvegardez les données dans une classe, choisissez une classe et cochez la case `Stocker les données dans la classe` (cette case est cochée par défaut quand une classe est choisie).
+Pour sauvegarder les données dans une classe, choisissez une classe et cochez la case `Stocker les données dans la classe`. Cette case est cochée par défaut quand une classe est choisie.
 
 #### Formats de sortie
 
@@ -246,7 +248,7 @@ Les formats de sortie possibles sont :
 - `xml`, un export pour Moodle.
 - `docx`, un export sous Word facilement modifiable correspondant au template fourni par l'utilisateur.
 
-> :information_source: **Info**
+> :information_source: **Génération sous format Word**
 > Le format `docx` n'est disponible que si vous avez sélectionné un template au préalable.
 
 ### Menu d'import de QCM
@@ -265,9 +267,9 @@ Les formats de fichiers supportés en import sont :
 
 La fonction d'analyse de l'import a été créée dans le but d'être la plus pratique possible, elle ne demande donc pas de formatter le texte dans un format précis mais nécessite de respecter plusieurs points : 
 
-- La mise en forme doit être la plus régulière possible, éviter les textes parasites entre les questions ou les changements de conventions
-- Si les réponses sont fournies, celle-ci doivent se trouver entre chaque question sur une ligne à part ou bien sur la même ligne que la question.
-- Les réponses sont détectés soit par le numéro de la réponse, soit par leur contenu. Tout autre type de réponse ne marchera pas.
+- La mise en forme doit être la plus régulière possible, éviter les textes parasites entre les questions ou les changements de conventions.
+- Si les réponses sont fournies, celles-ci doivent se trouver entre chaque question sur une ligne à part ou bien sur la même ligne que la question.
+- Les réponses sont détectées soit par le numéro de la réponse, soit par leur contenu. Tout autre type de réponse ne marchera pas.
 - Les questions ne doivent pas contenir de retour à la ligne.
 
 > Exemple de format possible  
@@ -290,19 +292,23 @@ Pour créer un dossier, cliquez sur `Nouveau` dans le menu déroulant des dossie
 
 #### Suppression de dossiers
 
-Les dossiers sont supprimés automatiquement quand le dernier fichier de questions qu'ils contiennent est supprimé.
+Pour supprimer un dossier, sélectionnez-le avec le menu déroulant et cliquez sur la poubelle à côté de son nom.
+
+> :warning: **Attention**  
+> Cette suppression est définitive et elle entraînera la suppression de tous les fichiers contenus dans ce dossier.
 
 #### Création de fichiers de questions
 
-Vous pouvez créer un fichier dans un dossier de la base de données à partir de ce menu ; pour cela, vous pouvez sélectionner le nom du dossier souhaité, puis sélectionner `Nouveau`. Vous pouvez ensuite spécifier le nom de ce nouveau fichier, qui ne soit pas un nom déjà pris par un fichier de ce même dossier, puis le sauvegarder avant ou après avoir inséré quelques questions dans la base de données à partir du menu du bas. Cette fonctionnalité est détaillée juste ensuite.
+Vous pouvez créer un fichier dans un dossier de la base de données à partir de ce menu ; pour cela, vous pouvez sélectionner le nom du dossier souhaité, puis choisir `Nouveau`. Vous pouvez ensuite spécifier le nom de ce nouveau fichier, qui ne soit pas un nom déjà pris par un fichier de ce même dossier, puis le sauvegarder avant ou après avoir inséré quelques questions dans la base de données à partir du menu du bas. Cette fonctionnalité est détaillée juste ensuite.
 
 #### Edition d'un fichier de questions
 
 ![Screenshot from 2023-08-14 10-43-08](https://github.com/PaulCreusy/mcqmaker/assets/91625562/49cffd02-43a6-4295-aa1f-7149ac032063)
 
-
 Vous pouvez éditer un fichier, que ce soit un nouveau ou un précédemment sauvegardé à l'aide de la partie inférieure de l'écran. Chaque question est affichée dans cette partie, en étant affectée à un numéro, et les choix de réponses possibles sont affichés en dessous, chacun associé à une case à cocher signifiant qu'il s'agit de la bonne réponse. Vous pouvez ajouter une option en cliquant sur le bouton `Ajouter une option` situé à la fin de la liste d'options déjà existantes.
+
 Vous pouvez également supprimer une question en cliquant sur le bouton poubelle situé à la fin de chaque question. 
+
 Vous pouvez finalement rajouter une question en cliquant sur le bouton `Ajouter une question` situé en bas de l'écran.
 
 #### Détection des erreurs
@@ -315,7 +321,7 @@ Lors de la sauvegarde d'un fichier, plusieurs vérifications sont effectuées su
 
 #### Suppression de fichiers de questions
 
-Pour supprimer un fichier de question sélectionnez-le avec les menus déroulants et cliquez sur la poubelle à côté de son nom.
+Pour supprimer un fichier de question, sélectionnez-le avec les menus déroulants et cliquez sur la poubelle à côté de son nom.
 
 > :warning: **Attention**  
 > Cette suppression est définitive.
