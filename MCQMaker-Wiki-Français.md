@@ -96,7 +96,7 @@ Il est également possible de modifier les dossiers utilisés par l'application 
 
 ### Les QCMs
 
-Afin de générer un QCM sous l'un des quatre formats d'export, txt, docx, xml et h5p, il faut tout d'abord créer la base de données. Pour cela il existe deux possibilités, soit en passant directement par le menu de création de QCM, soit en important un QCM déjà existant. Ensuite, vous pourrez générer un QCM en utilisant les bases de données que vous aurez créées.
+Afin de générer un QCM sous l'un des quatre formats d'export, txt, docx, xml et h5p, il faut tout d'abord créer la base de données. Pour cela il existe deux possibilités, soit en passant directement par le menu de [création de QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#cr%C3%A9ation-dun-qcm), soit en [important un QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#import-dun-qcm) déjà existant. Ensuite, vous pourrez [générer un QCM](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#export-dun-qcm) dans les formats d'export de votre choix en utilisant les bases de données que vous aurez créées.
 
 #### Création d'un QCM
 
@@ -110,29 +110,29 @@ Choisissez ensuite `Nouveau` dans le second menu déroulant et entrez le nom de 
 
 ![Screenshot from 2023-08-14 10-43-08](https://github.com/PaulCreusy/mcqmaker/assets/91625562/e84d8e14-3b0f-436f-b9d9-a0135e03dc88)
 
-> :pencil: **Note**  
-> Tous les menus de MCQMaker supportent l'usage de `Tab` et `Shift+Tab` pour passer à la case suivant ou à la case précédente. Cela peut vous permettre de rentrer vos questions beaucoup plus rapidement.
+> :pencil: **Navigation rapide**  
+> Tous les menus de MCQMaker supportent l'usage de `Tab` et `Shift+Tab` pour passer à la case suivante ou à la case précédente. Cela peut vous permettre de rentrer vos questions beaucoup plus rapidement.
 
 #### Import d'un QCM
 
-Pour importer un QCM, rendez vous dans le menu `Importer un QCM`.
+Pour importer un QCM, rendez-vous dans le menu `Importer un QCM`.
 
 ![Screenshot from 2023-08-14 13-59-55](https://github.com/PaulCreusy/mcqmaker/assets/91625562/d2de9deb-f8b0-436d-b32b-f4fadad67e6a)
 
-Vous pouvez ensuite copier-coller le texte à importer dans la zone de gauche ou bien charger un fichier en cliquant sur le bouton `Importer un QCM` juste au dessus, le texte sera ensuite importé dans la zone dédiée pour que vous puissiez le modifier si besoin. Cochez si besoin la case `Réponses indiquées` si le texte contient les réponses du QCM. Cliquez ensuite sur le bouton `Lancer l'analyse` pour analyser votre texte et détecter les questions. Vous trouverez plus d'informations sur les types de format supportés pour l'analyse dans la section [formats supportés par l'analyse](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-support%C3%A9s-par-lanalyse).
+Vous pouvez ensuite copier-coller le texte à importer dans la zone de gauche ou bien charger un fichier en cliquant sur le bouton `Importer un QCM` juste au-dessus, le texte sera ensuite importé dans la zone dédiée pour que vous puissiez le modifier si besoin. Cochez si besoin la case `Réponses indiquées` si le texte contient les réponses du QCM. Cliquez ensuite sur le bouton `Lancer l'analyse` pour analyser votre texte et détecter les questions. Vous trouverez plus d'informations sur les types de format supportés pour l'analyse dans la section [formats supportés par l'analyse](https://github.com/PaulCreusy/mcqmaker/wiki/MCQMaker-Wiki-Fran%C3%A7ais#formats-support%C3%A9s-par-lanalyse).
 
-Le résultat s'affichera sous forme de texte dans la zone de droite. Vérfiez-le rapidement pour corriger les erreurs dans la zone de gauche si besoin. Vous pouvez alors, comme dans le menu de création de QCM, sélectionner un dossier et entrer un nom de fichier puis cliquer sur le bouton `Convertir en base de données`. Vous serez alors redirigé dans le menu de création de QCM avec toutes vos questions importées pour faire les dernières corrections.
+Le résultat s'affichera sous forme de texte dans la zone de droite. Vérifiez-le rapidement pour corriger les erreurs dans la zone de gauche si besoin. Vous pouvez alors, comme dans le menu de création de QCM, sélectionner un dossier et entrer un nom de fichier puis cliquer sur le bouton `Convertir en base de données`. Vous serez alors redirigé dans le menu de création de QCM avec toutes vos questions importées pour effectuer les dernières corrections.
 
 ![Screenshot from 2023-08-14 14-09-35](https://github.com/PaulCreusy/mcqmaker/assets/91625562/298ade3e-6e51-4abe-90fa-1d702612380c)
 
-> :pencil: **Note**  
+> :pencil: **Conseils pour faciliter l'analyse**  
 > Faites attention à bien nettoyer le texte avant le texte avant import pour le rendre le plus régulier possible et enlever par exemple les phrases de consigne. Le résultat sera ainsi bien meilleur.
 
 
 #### Export d'un QCM
 
-> :pencil: **Note**  
-> MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations.
+> :pencil: **Bases de données par défaut**  
+> MCQMaker est fourni avec plusieurs fichiers de questions de démonstration, nous vous conseillons de les utiliser pour vos premières manipulations afin de vous familiariser avec ce menu et les formats d'export.
 
 Pour créer un QCM, rendez vous dans le menu `Générer un QCM`.
 
