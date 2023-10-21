@@ -288,6 +288,9 @@ La fonction d'analyse de l'import a été créée dans le but d'être la plus pr
 > Exemple de format possible  
 > What region is Lille located in? a) Normandy b) Brittany c) Hauts-de-France d) Auvergne-Rhône-Alpes
 
+> :information_source: **Exemple de fichier à importer**  
+> La page [Import MCQ Example](https://github.com/PaulCreusy/mcqmaker/wiki/Import-MCQ-Example) contient un exemple de texte pouvant être utilisé pour un import de QCM.
+
 ### Menu de création de QCM
 
 ![Screenshot from 2023-08-14 09-53-59](https://github.com/PaulCreusy/mcqmaker/assets/91625562/b3a11408-fd31-4f3c-be1a-3185e06997b4)
