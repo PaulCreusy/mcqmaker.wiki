@@ -162,9 +162,15 @@ Cette section présente en détails toutes les fonctionnalités des menus de MCQ
 
 ### Mise à jour
 
+#### Mise à jour automatique
+
 Pour mettre à jour MQCMaker, exécutez le programme `Update.exe` situé dans le dossier de MCQMaker. Indiquez que vous souhaitez effectuer la mise à jour et patientez quelques instants. Un popup vous indiquera que la mise à jour a bien été effectuée ou que vous possédez déjà la dernière version de MCQMaker.
 
-Il vous est également possible d'effectuer une mise à jour manuelle du logiciel si vous le souhaitez. Pour cela, rendez-vous sur cette [page](https://github.com/PaulCreusy/mcqmaker/releases) et téléchargez la version que vous voulez installer. Vous n'aurez ensuite qu'à remplacer les dossiers `data`, `Classes`, `Export`, `Question Database` et `Templates` pour ceux que vous utilisiez dans la version précédente, afin de récupérer toutes les données que vous aviez créées antérieurement.
+#### Mise à jour manuelle
+
+Si cette procédure de mise à jour automatique échoue, vous pouvez également effectuer une mise à jour manuelle de MCQMaker.
+
+Il vous est également possible d'effectuer une mise à jour manuelle du logiciel si vous le souhaitez. Pour cela, rendez-vous sur cette [page](https://github.com/PaulCreusy/mcqmaker/releases) et téléchargez la version que vous voulez installer. Vous n'aurez ensuite qu'à remplacer les dossiers `data`, `Classes`, `Export`, `Question Database` et `Templates` pour ceux que vous utilisiez dans la version précédente, afin de récupérer toutes vos données antérieures.
 
 ### Menu principal
 
