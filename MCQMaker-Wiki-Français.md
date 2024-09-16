@@ -27,6 +27,10 @@ Pour installer MCQMaker sous MacOS, rendez-vous sur la page [releases](https://g
 
 Entrez dans le dossier et démarrez l'application en double cliquant sur le fichier `MCQMaker`.
 
+Lors de la première utilisation, une pop-up d'avertissement peut apparaître en bloquant le démarrage. Cela se produit car MCQMaker n'a pas encore été officiellement certifié par Apple. Pour éviter cela, faites un clic droit sur le fichier `MCQMaker` et cliquez sur `Ouvrir`, puis ouvrir à nouveau quand la pop-up s'ouvre.
+
+Vous pouvez ensuite glisser et déposer MCQMaker dans vos applications.
+
 ### Installation Linux
 
 Pour installer MCQMaker sous Linux, rendez-vous sur la page [releases](https://github.com/PaulCreusy/mcqmaker/releases) du répertoire et téléchargez la dernière version Linux fournie. Déplacez ensuite le fichier zip téléchargé dans le dossier dans lequel vous souhaitez installer MCQMaker et décompressez-le.
